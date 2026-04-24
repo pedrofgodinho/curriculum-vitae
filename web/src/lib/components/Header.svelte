@@ -4,7 +4,7 @@
 	let { meta }: { meta: Meta } = $props()
 </script>
 
-<header class="pb-10 sm:pb-12 border-b border-neutral-800 flex items-center justify-between gap-10">
+<header class="pb-10 sm:pb-12 border-b border-neutral-800 flex flex-col-reverse sm:flex-row sm:items-center justify-between gap-8 sm:gap-10">
 	<div class="flex-1 min-w-0">
 		<h1 class="text-4xl sm:text-5xl font-semibold text-white tracking-tight">{meta.name}</h1>
 		<p class="text-base sm:text-lg text-neutral-200 mt-3 font-medium">{meta.title}</p>
@@ -99,12 +99,12 @@
 		</div>
 	</div>
 
-	<div class="flex flex-col items-end gap-2.5 shrink-0">
+	<div class="flex flex-row sm:flex-col items-center sm:items-end gap-4 sm:gap-2.5 shrink-0">
 		{#if meta.photo?.web !== false && meta.photo?.file}
 			<img
 				src="/{meta.photo.file}"
 				alt={meta.name}
-				class="size-28 rounded-sm object-cover border border-neutral-700 bg-neutral-900"
+				class="size-24 sm:size-28 rounded-sm object-cover border border-neutral-700 bg-neutral-900"
 			/>
 		{/if}
 
@@ -113,7 +113,7 @@
 				href="/cv.pdf"
 				target="_blank"
 				rel="noopener noreferrer"
-				class="inline-flex items-center justify-center gap-2 w-28 px-3 py-1.5 text-sm font-medium bg-[var(--accent)] text-white rounded-sm hover:opacity-90 transition-opacity"
+				class="inline-flex items-center justify-center gap-2 w-auto sm:w-28 px-3 py-1.5 text-sm font-medium bg-[var(--accent)] text-white rounded-sm hover:opacity-90 transition-opacity"
 			>
 				<svg xmlns="http://www.w3.org/2000/svg" class="size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 					<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
