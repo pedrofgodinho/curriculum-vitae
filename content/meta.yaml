@@ -3,10 +3,10 @@ photo:
   file: "photo.jpg"   # filename in content/
   web: true           # show on website
   pdf: false          # show in PDF
-title: "B.Sc. in Telecommunications and Informatics Engineering"
+title: "Associate Security Researcher at Snyk"
 affiliation:
-  department: "Instituto Superior Técnico"
-  institution: "Department of Electrical and Computer Engineering"
+  department: "M.Sc. in Telecommunications and Informatics Engineering"
+  institution: "Instituto Superior Técnico"
   # address: "Building 123, Room 456, Cambrew, MA"
 contact:
   email: "pedro.fernandez.godinho@gmail.com"

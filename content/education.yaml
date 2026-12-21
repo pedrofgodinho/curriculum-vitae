@@ -1,11 +1,11 @@
 - org: "Instituto Superior Técnico"
   location: "Lisbon, Portugal"
   entries:
-    - title: "M.Sc. in Computer Science, Expected October 2026"
+    - title: "M.Sc. in Telecommunications and Informatics Engineering, November 2026"
       details:
-        - "Expected graduation date: October 2026"
+        - "Final grade: 19/20"
         - "Specializing in Internet Security"
-        - "_Thesis:_ SagaPT: Specialized-Agent Graph Architecture for Penetration Testing - A framework that orchestrates multiple specialized agents to perform penetration testing tasks, leveraging a state machine to manage the flow of information between agents"
+        - "_Thesis:_ SagaPT: Specialized-Agent Graph Architecture for Penetration Testing"
         - "_Advisors:_ Prof. Rui Valadas and Prof. Tiago Domingues"
     - title: "B.Sc. in Telecommunications and Informatics Engineering, October 2025"
 - org: "Salesianos de Manique"

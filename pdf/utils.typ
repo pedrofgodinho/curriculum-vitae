@@ -62,8 +62,8 @@
 
 #let _build-desc(item) = {
   let d = item.at("details", default: none)
-  if d == none { list() }
-  else if type(d) == array { list(..d.map(render-md)) }
+  if d == none { none }
+  else if type(d) == array { if d.len() == 0 { none } else { list(..d.map(render-md)) } }
   else { list(render-md(d)) }
 }
 
@@ -74,30 +74,41 @@
     if "entries" in item {
       if item.entries.len() == 1 {
         let e = item.entries.at(0)
+        let desc = _build-desc(e)
         cv-entry(
           title: render-md(e.title),
           society: item.at("org", default: ""),
           date: render-md(e.at("date", default: "")),
           location: item.at("location", default: ""),
-          description: _build-desc(e),
+          description: if desc == none { [] } else { desc },
         )
       } else {
         cv-entry-start(society: item.at("org", default: ""), location: item.at("location", default: ""))
         for e in item.entries {
-          cv-entry-continued(
-            title: render-md(e.title),
-            date: render-md(e.at("date", default: "")),
-            description: _build-desc(e),
-          )
+          let desc = _build-desc(e)
+          if desc == none {
+            cv-entry-continued(
+              title: render-md(e.title),
+              date: render-md(e.at("date", default: "")),
+            )
+            v(-1.1em)
+          } else {
+            cv-entry-continued(
+              title: render-md(e.title),
+              date: render-md(e.at("date", default: "")),
+              description: desc,
+            )
+          }
         }
       }
     } else {
+      let desc = _build-desc(item)
       cv-entry(
         title: render-md(item.at("title", default: "")),
         society: item.at("org", default: ""),
         date: render-md(item.at("date", default: "")),
         location: item.at("location", default: ""),
-        description: _build-desc(item),
+        description: if desc == none { [] } else { desc },
       )
     }
   }

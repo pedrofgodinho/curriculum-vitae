@@ -19,7 +19,7 @@ items:
     c2: "Unity, Unreal Engine, Godot"
 
   - c1: "Cybersecurity"
-    c2: "Ghidra, Binary Ninja, pwntools, OWASP ZAP, GDB, Wireshark"
+    c2: "Penetration Testing, Web Application Security, Security Research, Reverse Engineering, Threat Analysis, Ghidra, Binary Ninja, pwntools, OWASP ZAP, GDB, Wireshark"
 
   - c1: "General"
     c2: "Git, Linux, Shell Scripting, SQL, Networking, Proxmox, Microsoft Office, DaVinci Resolve, LaTeX, Typst"
